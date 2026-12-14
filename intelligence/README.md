@@ -1,0 +1,4 @@
+# Intelligence foundation
+Additive local SQLite prototype. Existing watcher.py, CLI, configuration, logo, and notification paths are unchanged. The store accepts the watcher's URL-to-hash maps and records reviewable signals; it is not yet wired into scheduled scans. No private data belongs in Git. Use an in-memory or external local database. This prototype is not a hosted multi-user security boundary.
+Run tests: python -m unittest discover -s tests
+Next: authenticated company CRUD, persistent scan snapshots and run IDs, bounded and validated crawler, complete-scan detection, event delivery retries, public directory import with provenance, and authenticated integration endpoints. Do not expose a crawler or database to the internet before security review. Current signal deduplication is by transition fingerprint; recurring identical transitions require run identity in the next migration.
